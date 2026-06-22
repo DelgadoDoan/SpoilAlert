@@ -5,11 +5,13 @@
   --foreground: #171717;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+@theme {
+  --color-brand-bg: #EED1A9;
+  --color-brand-button: #9A5443;
+  --color-brand-button-hover: #824334;
+  --color-brand-text: #1A1A1A;
+  
+  --font-pixel: var(--font-pixel), monospace;
 }
 
 @media (prefers-color-scheme: dark) {
