@@ -61,9 +61,12 @@ export const CategoryTable: React.FC<CategoryTableProps> = ({ items }) => {
       {/* Column 3: Duration */}
       <div className="flex flex-col py-3 px-1 gap-4 items-center border-l border-[#9A5443]/30">
         {items.map((item) => (
-          <div key={item.id} className="h-[40px] flex flex-col justify-center leading-none text-[9px] sm:text-[11px]">
-            <div>{item.duration.days} days</div>
-            <div>{item.duration.months} months</div>
+          <div key={item.id} className="h-[40px] flex flex-col justify-center leading-tight text-[9px] sm:text-[11px] gap-0.5">
+            {item.duration.years > 0 && (
+              <div>{item.duration.years} {item.duration.years === 1 ? 'year' : 'years'}</div>
+            )}
+            <div>{item.duration.months} {item.duration.months === 1 ? 'month' : 'months'}</div>
+            <div>{item.duration.days} {item.duration.days === 1 ? 'day' : 'days'}</div>
           </div>
         ))}
       </div>
